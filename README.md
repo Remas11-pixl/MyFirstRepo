@@ -11,6 +11,7 @@ To learn how to:
 - Edit and update a README file
 
 Lab9 -Git push and Pull
+Update made directly on GitHup
 
 
 
